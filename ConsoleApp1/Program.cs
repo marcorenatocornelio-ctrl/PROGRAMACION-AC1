@@ -93,10 +93,6 @@ namespace ConsoleApp1
                         Console.WriteLine("Saliendo del terminal");
                         break;
 
-
-
-                    
-                    
                     }
                 }
             }
